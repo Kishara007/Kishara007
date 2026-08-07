@@ -21,9 +21,4 @@ I specialize in building custom web applications, professional business portfoli
 *   **Portfolio:** [portfolio-kishara-dilshan.pages.dev](https://portfolio-kishara-dilshan.pages.dev/)
 *   **Email:** kisharadilshan007@gmail.com
 
----
 
-### 📊 GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kishara007&show_icons=true&theme=transparent&hide_border=true&title_color=3B82F6&icon_color=3B82F6" alt="Kishara's GitHub Stats" />
-</p>
