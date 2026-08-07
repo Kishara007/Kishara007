@@ -24,4 +24,6 @@ I specialize in building custom web applications, professional business portfoli
 ---
 
 ### 📊 GitHub Stats
-![Kishara's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kishara007&show_icons=true&theme=transparent&hide_border=true&title_color=3B82F6&icon_color=3B82F6)
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Kishara007&show_icons=true&theme=transparent&hide_border=true&title_color=3B82F6&icon_color=3B82F6" alt="Kishara's GitHub Stats" />
+</p>
