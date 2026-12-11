@@ -1,6 +1,6 @@
-## Hi, I'm Kishara Dilshan 👋
+## Hi, I'm Kishara Dilshan <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28" alt="waving hand" />
 
-### Full-Stack Software Engineer
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=2563EB&vCenter=true&width=460&lines=Full-Stack+Software+Engineer;Building+SaaS+%26+Web+Apps;React%2C+Next.js%2C+Astro+%26+TypeScript;Node.js%2C+Python+%26+Supabase)](https://studio.pixelpiestudio.com/)
 
 I build web applications, small SaaS products, and zero-server browser utilities. I enjoy turning complex workflows into clean, reliable software.
 
